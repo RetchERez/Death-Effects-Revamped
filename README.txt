@@ -1,18 +1,13 @@
 Death Effects Revamped v1.1
 Titan Quest Anniversary Edition
 
-GETTING BLOOD POOLS
+BLOOD POOLS NEED ONE COPY STEP
 
-Workshop subscribers receive the mod and all three GameFolder files together
-Steam downloads them into Workshop storage
-Pools need one additional copy step so Titan Quest can load the helper
+Subscribe to receive the mod and its GameFolder files
+Copy the three files inside GameFolder beside TQ.exe once to enable pools
+Steam downloads the files but does not perform this copy
 
-Subscribe
-Open the downloaded mod folder and its GameFolder folder
-Copy the three files inside GameFolder beside TQ.exe
-Activate the mod through Custom Quest
-
-The full release is also available here
+Full download and instructions
 https://github.com/RetchERez/Death-Effects-Revamped/releases/tag/v1.1
 
 Death Effects Revamped v1.1 brings the original Death Effects visuals to the
@@ -39,76 +34,50 @@ color families where both effects are present. Plants and solid elementals
 can keep their death visuals without an added pool. Protected scripted deaths
 retain their native behavior.
 
-INSTALLATION
+INSTALLATION FOR WORKSHOP SUBSCRIBERS
 
-Workshop subscribers
+1) Subscribe and wait for the download to finish then close Titan Quest
+2) In Steam right click Titan Quest Anniversary Edition and choose Manage then Browse local files
+3) Keep that game folder open and open a second Explorer window at the same location
+4) In the second window go up twice to steamapps then open the folder below
 
-1) Subscribe to Death Effects Revamped v1.1 and wait for Steam to finish downloading
-2) Close Titan Quest
-3) In your Steam Library right click Titan Quest Anniversary Edition
-4) Choose Manage then Browse local files
-5) Keep this game folder open because it contains TQ.exe
-6) Open a second Explorer window at the same game folder
-7) Go up two folders to steamapps
-8) Open workshop then content then 475150 then 3837913849
-9) Open Death Effects Revamped v1.1 then GameFolder
-10) Copy the three files listed below into the first window beside TQ.exe
+workshop\content\475150\3837913849\Death Effects Revamped v1.1\GameFolder
+
+5) Copy these three files from GameFolder into the game folder beside TQ.exe
 
 BGR_Landing_v114.asi
 BGR_Landing_v114_payload.dll
 winmm.dll
 
-Copy the files inside GameFolder directly into the game installation folder
-The pool files come with the subscription and do not require another download
-Steam cannot perform this copy automatically
-Perform it once and repeat it when an update instructs you to replace the helper
+6) Start Titan Quest and enable Advanced Effects in video settings
+Activate Death Effects Revamped v1.1 through Custom Quest
+Accept the bounce mod message then choose Play Titan Quest and load your character
 
-If Steam is still downloading or updating wait for it to finish before opening
-the Workshop item folder
-If the folder still shows v1.0 the v1.1 update has not arrived yet
+Activate the Custom Quest again after restarting the game or returning to the main menu
 
-Full ZIP without a Workshop subscription
+If pools already work from v1.0 the installed helper files remain compatible
+If the Workshop folder still says v1.0 wait for the v1.1 update to download
+If you already use an ASI loader follow the loader note below
 
-Download Death_Effects_Revamped_v1.1.zip from the release page above
-Right click the ZIP and choose Extract All before continuing
+MANUAL INSTALL WITHOUT WORKSHOP
 
-1) Close Titan Quest
-2) Copy Death Effects Revamped v1.1 into Documents\My Games\Titan Quest - Immortal Throne\CustomMaps
-3) Copy the three files inside GameFolder into the game installation folder beside TQ.exe
-
+Download Death_Effects_Revamped_v1.1.zip from the release page and choose Extract All
+Close Titan Quest
+Copy Death Effects Revamped v1.1 into Documents\My Games\Titan Quest - Immortal Throne\CustomMaps
 Create CustomMaps if needed
-Choose the subscribed copy or the manually installed copy when activating the mod
+Copy the three files from GameFolder beside TQ.exe
+Launch through Custom Quest as described in step 6 above
 
-Existing ASI loader users
+EXISTING ASI LOADER
 
 If you already use a compatible ASI loader keep it and skip the bundled winmm.dll
-Place BGR_Landing_v114.asi and BGR_Landing_v114_payload.dll together where your
-loader can find the ASI file
+Place BGR_Landing_v114.asi and BGR_Landing_v114_payload.dll together where your loader can find the ASI file
 
-Launching the mod
-
-1) Start Titan Quest and enable Advanced Effects in the video options
-2) Activate Death Effects Revamped v1.1 under Custom Quest
-3) Click OK on the expected bounce mod notice
-4) Choose Play Titan Quest and load your character
-
-Repeat Custom Quest activation after restarting the game or returning to the main menu
-Growing pools appear beneath eligible corpses after they land
-
-UPDATING FROM v1.0
-
-Workshop subscribers receive the v1.1 mod folder through Steam
-The three helper files are the same binaries used by v1.0
-If you already installed them and pools work the same files remain compatible
-Activate the v1.1 Custom Quest entry
-Manual installs can move the older mod folder outside CustomMaps to avoid duplicate entries
-
-REMOVING THE POOL HELPER
+REMOVING THE HELPER
 
 Close Titan Quest
 Remove BGR_Landing_v114.asi and BGR_Landing_v114_payload.dll from the game folder
 Remove the bundled winmm.dll only if you installed it for this mod and no other mod needs it
-Unsubscribe or remove the Custom Quest folder to remove the database effects
 
 COMPATIBILITY
 
