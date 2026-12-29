@@ -16,6 +16,12 @@ Work by other people stays theirs, under their own terms. Credits are in the REA
 
 Death Effects is by i.n.s.a.n.e. and the Anniversary Edition port is by nargil66, who gave permission for this version. The included `winmm.dll` is Ultimate ASI Loader by ThirteenAG, under the MIT License. The full license text is in [README.txt](README.txt).
 
+## Using this work
+
+The original parts of this project made by Retch are all rights reserved. You may download them and use them for personal play. Please ask first, by opening an issue, before you re-upload them, include them in another project, publish a changed version or sell them.
+
+This does not limit rights you have by law, or rights that other licenses give you for third-party parts.
+
 ## No warranty
 
 This project is provided "as is", without warranty of any kind, express or implied. To the extent the law allows, the author is not liable for any damage or loss from using it, including lost saves. Keep a backup of your files.
